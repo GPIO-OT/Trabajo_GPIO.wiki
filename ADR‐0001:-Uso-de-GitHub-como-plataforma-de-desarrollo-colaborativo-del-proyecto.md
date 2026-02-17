@@ -1,5 +1,12 @@
 # ADR-0001: Uso de GitHub para almacenamiento y control de versiones del código fuente
 
+## Índice
+- [Estado](#Estado)
+- [Contexto](#Contexto)
+- [Decisión](#Decisión)
+- [Consecuencias](#Consecuencias)
+- [Alternativas consideradas](#Alternativas-consideradas)
+
 ## Estado
 
 * Estado: Aceptado
