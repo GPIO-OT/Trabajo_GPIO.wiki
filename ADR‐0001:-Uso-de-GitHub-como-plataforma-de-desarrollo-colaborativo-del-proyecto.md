@@ -1,4 +1,4 @@
-# ADR-0001: Uso de GitHub para almacenamiento y control de versiones del código fuente
+# ADR-0001: Uso de GitHub como plataforma de desarrollo colaborativo del proyecto
 
 ## Índice
 - [Estado](#Estado)
