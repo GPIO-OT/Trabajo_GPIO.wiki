@@ -1,11 +1,18 @@
 # ADR-0002: Metodología de trabajo del equipo
 
 ## Índice
-[Estado](#Estado)
-[Contexto](#Contexto)
-[Contexto](#Contexto)
+- [Estado](#Estado)
+- [Contexto](#Contexto)
+- [Decisión](#Decisión)
+- [Planificación](#Planificación)
+- [Desarrollo](#Desarrollo)
+- [Pruebas](#Pruebas)
+- [Despliegue](#Despliegue)
+- [Mantenimiento](#Mantenimiento)
+- [Consecuencias](#Consecuencias)
+- [Alternativas consideradas](#Alternativas-consideradas)
 
-[Contexto](#Contexto)
+
 
 
 ## Estado
@@ -30,7 +37,6 @@ Se requiere una metodología que permita:
 Como el equipo posee un tamaño reducido, las metodologías basadas en documentación extensa ralentizarían el progreso. Sin embargo, la ausencia de documentación puede provocar desorganización y deuda técnica.
 
 ## Decisión
-
 Se adopta una metodología ágil basada en Scrum, adaptada a un equipo pequeño. Se mantienen las reuniones retrospectivas, planificación de sprints, se harán reuniones semanales en vez de diarias, no hay roles de Scrum Master y Product Owner.
 
 El proceso que se va a seguir es el siguiente:
