@@ -23,12 +23,11 @@ El equipo inicia el desarrollo de una página web en la nube como sistema de vot
 * Historial de cambios del código
 * Recuperación ante errores
 * Revisión de código antes de integrar cambios
-* Integración futura con herramientas de despliegue continuo (CI/CD)
 * Acceso remoto al repositorio desde distintas ubicaciones
 
 ## Decisión
 
-Se decide utilizar Git como sistema de control de versiones y GitHub como plataforma remota de almacenamiento, colaboración y gestión del ciclo de vida del desarrollo del código fuente. 
+Se decide utilizar Git como sistema de control de versiones y GitHub como plataforma remota de almacenamiento, colaboración y gestión del ciclo de vida del desarrollo del proyecto. 
 
 La elección de GitHub no se basa solamente en su capacidad para alojar repositorios, también actúa como una plataforma integral de trabajo colaborativo para el equipo de desarrollo: 
 * Incluye un sistema de gestión de Proyectos y de gestión de tareas (Issues) que permite asignar trabajo, priorizar funcionalidades y hacer seguimiento de errores.
@@ -41,7 +40,7 @@ Además, el equipo de desarrollo ya posee experiencia previa utilizando GitHub, 
 ### Positivas
 * Historial completo y trazable de cambios
 * Trabajo paralelo seguro entre desarrolladores
-* Revisión de código estructurada
+* Revisión de código mediante pull request
 * Backup remoto automático del proyecto
 * Gestión del proyecto, y gestión de tareas y errores mediante Issues
 * Integra herramienta para compartir documentación
@@ -49,7 +48,7 @@ Además, el equipo de desarrollo ya posee experiencia previa utilizando GitHub, 
 
 ### Negativas
 * Curva de aprendizaje inicial para miembros sin experiencia en Git, en caso de que se integre un nuevo miembro al proyecto
-* No es apta para usuarios no técnicos que necesitan visualizar el estado o documentación del proyecto, ya que la interfaz está orientada a desarrolladores
+* No es apta para usuarios no técnicos que necesitan visualizar documentación y el estado del proyecto, ya que la interfaz está orientada a desarrolladores
 
 ## Alternativas consideradas
 
