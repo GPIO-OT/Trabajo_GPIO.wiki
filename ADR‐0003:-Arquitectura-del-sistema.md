@@ -1,5 +1,4 @@
 # ADR‐0003: Arquitectura del sistema
-# ADR-0002: Metodología de trabajo del equipo
 
 ## Índice
 - [Estado](#Estado)
