@@ -62,7 +62,7 @@ El Docker Compose se utiliza para levantar el sistema completo con un único com
 ## Alternativas consideradas
 
 1. Un solo Docker para frontend, backend y base de datos
-* Rechazado por peor mantenibilidad, peor seguridad y evitar tener un único punto de fallo
+* Rechazado por ser peor para realizar mantenimiento y cambios, peor seguridad y para evitar tener un único punto de fallo
 
 2. Kubernetes
 * Rechazado por complejidad excesiva para el tamaño del proyecto
