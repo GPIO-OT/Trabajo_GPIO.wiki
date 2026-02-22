@@ -68,4 +68,4 @@ El Docker Compose se utiliza para levantar el sistema completo con un único com
 * Rechazado por complejidad excesiva para el tamaño del proyecto
 
 3. Podman
-* Rechazado por tener menos conocimiento de su funcionamiento por parte del equipo de desarrollo. Además, su instalación podría haber dado problemas a ls desarrolladores que trabajan desde el laboratorio virtual (Guacamole).
+* Rechazado por tener menos conocimiento de su funcionamiento por parte del equipo de desarrollo. Además, su instalación podría haber dado problemas a los desarrolladores que trabajan desde el laboratorio virtual (Guacamole).
