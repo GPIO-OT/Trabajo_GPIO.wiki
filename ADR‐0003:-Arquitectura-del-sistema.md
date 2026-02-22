@@ -28,7 +28,7 @@ El sistema para este proyecto consiste en una aplicación web de votación acces
 
 ## Decisión
 
-<img width="936" height="441" alt="image" src="https://github.com/user-attachments/assets/064bde5e-1c12-4526-8daf-e7afcdb653df" />
+<img width="704" height="310" alt="image" src="https://github.com/user-attachments/assets/1fe7cbad-0104-4e44-896d-208df8cbb9d0" />
 
 Se adopta una arquitectura en tres bloques ejecutados en contenedores Docker orquestados mediante Docker Compose:
 * Frontend: Aplicación cliente desarrollada en React + TypeScript
