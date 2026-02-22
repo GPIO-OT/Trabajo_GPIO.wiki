@@ -19,7 +19,7 @@
 * Responsables de la decisión: Equipo de desarrollo
 
 ## Contexto
-El sistema para este proyecto consiste en una aplicación web de votación accesible desde navegador. El equipo necesita una arquitectura que permita:
+El sistema consiste en una aplicación web de votación accesible desde navegador. El equipo necesita una arquitectura que permita:
 
 * Facilidad de despliegue en entornos locales y, en el futuro, en entorno cloud
 * Posibilidad de evolución futura
