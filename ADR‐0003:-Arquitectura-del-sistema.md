@@ -30,7 +30,7 @@ El sistema consiste en una aplicación web de votación accesible desde navegado
 
 <img width="704" height="310" alt="image" src="https://github.com/user-attachments/assets/1fe7cbad-0104-4e44-896d-208df8cbb9d0" />
 
-Se adopta una arquitectura en tres bloques ejecutados en contenedores Docker orquestados mediante Docker Compose:
+Se adopta una arquitectura en tres bloques, ejecutados en contenedores Docker, orquestados mediante Docker Compose:
 * Frontend: Aplicación cliente desarrollada en React + TypeScript
 * Backend: API REST desarrollada en Flask (Python)
 * Base de datos: MySQL
@@ -54,10 +54,11 @@ El Docker Compose se utiliza para levantar el sistema completo con un único com
 * Despliegue sencillo para todos los desarrolladores
 * Reproducibilidad del entorno
 * Facilita pruebas independientes por componente
+* Escalabilidad horizontal: permite agregar más contenedores si una de las partes se satura
 
 ### Negativas
 * Necesidad de gestionar comunicación entre servicios
-* Posible aumento de latencia
+* Posible aumento de latencia en la conexión Frontend-Backend
 
 ## Alternativas consideradas
 
@@ -68,4 +69,4 @@ El Docker Compose se utiliza para levantar el sistema completo con un único com
 * Rechazado por complejidad excesiva para el tamaño del proyecto
 
 3. Podman
-* Rechazado por tener menos conocimiento de su funcionamiento por parte del equipo de desarrollo. Además, su instalación podría haber dado problemas a los desarrolladores que trabajan desde el laboratorio virtual (Guacamole).
+* Rechazado porque el el equipo de desarrollo tiene menos conocimiento de su funcionamiento. Además, su instalación podría haber dado problemas a los desarrolladores que trabajan desde el laboratorio virtual (Guacamole).
