@@ -34,15 +34,15 @@ Se requiere una metodología que permita:
 Como el equipo posee un tamaño reducido, las metodologías basadas en documentación extensa ralentizarían el progreso. Sin embargo, la ausencia de documentación puede provocar desorganización y deuda técnica.
 
 ## Decisión
-Se adopta una metodología ágil basada en Scrum, adaptada a un equipo pequeño. Se mantienen las reuniones retrospectivas, planificación de sprints, se harán reuniones semanales en vez de diarias, no hay roles de Scrum Master y Product Owner. 
+Se adopta una metodología ágil inspirada en Scrum. Se realizan reuniones retrospectivas, planificación de sprints, reuniones semanales en vez de diarias, pero no hay rol de Scrum Master ni de Product Owner. 
 
-Los 4 integrantes son full stack, por lo que cada uno puede tener tareas de frontend, backend y relacionada con la base de datos. Esto hace que los integrantes del equipo tengan libertad para realizar cualquier tipo de tareas.
+Los 4 integrantes son full stack. Cada uno puede tener tareas de diversos tipos. Esto hace que los integrantes del equipo tengan libertad para realizar cualquier tipo de tareas. Los integrantes pueden hacer uso de herramientas de IA para acelerar el trabajo, con ciertas restricciones que se verán más adelante.
 
 El proceso de planificación que se va a seguir es el siguiente:
 
 ## Planificación
 * Backlog gestionado mediante Issues
-* Priorización y asignación de tareas realizada por todos los miembros del equipo. Si es necesario, se pueden crear y asignar nuevas tareas a mitad del sprint. Al crear una tarea, es necesario asignarla al sprint actual, el encargado de realizarla, su prioridad y cuántas horas son necesarias dedicarle.
+* Priorización y asignación de tareas realizada por todos los miembros del equipo. Si es necesario, se pueden crear y asignar nuevas tareas a mitad del sprint. Al crear una tarea, es necesario indicar a qué sprint pertenece, el encargado de realizarla, su prioridad y cuántas horas son necesarias dedicarle.
 * Sprints de 2 semanas
 * Reuniones semanales para analizar el progreso del proyecto
 * Reuniones retrospectivas para analizar qué ha ido bien y posibles mejoras
@@ -57,12 +57,12 @@ Cada tarea tendrá asignada una prioridad:
 * Trabajo en ramas: main (producción), desarrollo (para las pruebas) y ramas personales para implementar código
 * Integración mediante Pull Requests
 * Commits pequeños y descriptivos
-* Utilización de herramientas de IA para el desarrollo y documentación
+* Utilización de herramientas de IA para el desarrollo de código y documentación
 
-### Utilización de la IA
-El uso de la IA en este proyecto proporciona ventaja para cumplir con los objetivos establecidos en los sprints, gracias a la generación asistida de código, elaboración de plantillas y mejoras en la documentación. Sin embargo, su uso tiene ciertas restricciones para asegurar la calidad del producto y su mantenimiento:
-* Todo el código generado debe ser revisado por una persona antes de integrarse. Los desarrolles deben entender el código generado para que sea posible añadir futuras funcionalidades y arreglar errores.
-* Las decisiones técnicas nunca se delegan a la IA
+### Utilización de la IA y restricciones
+El uso de la IA en este proyecto busca proporcionar una mayor velocidad para cumplir con los objetivos establecidos en los sprints, gracias a la generación asistida de código, elaboración de plantillas y documentación. Sin embargo, su uso tiene ciertas restricciones para asegurar la calidad del producto y su mantenimiento:
+* Todo el código generado debe ser revisado por dos integrantes del equipo antes de integrarse. Los desarrolles deben entender el código generado para que sea posible añadir futuras funcionalidades y arreglar errores
+* Las decisiones técnicas nunca se deben delegar a la IA
 * No se introducirán datos sensibles, credenciales ni información privada en los asistentes
 * Los Pull Requests deben poder explicarse sin depender de la IA
 
@@ -84,12 +84,12 @@ El uso de la IA en este proyecto proporciona ventaja para cumplir con los objeti
 * Mejora de calidad mediante revisiones de código
 * Visibilidad del progreso del proyecto
 * Reducción de riesgos técnicos
-* Más libertad e importancia en el proyecto a todos los miembros del equipo
-* Aumento en productividad en tareas repetitivas y en documentar, gracias a la IA
+* Más libertad e importancia en el proyecto para todos los miembros del equipo
+* Aumento en productividad en desarrollar código y documentar, gracias a las herramientas de IA
 
 ### Negativas
 * Requiere disciplina constante del equipo
-* Este método adaptado es menos restrictivo que el Scrum original y, sumado a que no hay una persona encargada de gestionar el proyecto, la desorganización puede ser mayor
+* Esta metodología adaptada es menos restrictiva que el Scrum original y, sumado a que no hay una persona encargada de gestionar el proyecto, la desorganización puede ser mayor
 
 ## Alternativas consideradas
 
