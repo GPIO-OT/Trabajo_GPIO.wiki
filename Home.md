@@ -12,4 +12,4 @@ Esto no significa que vayamos a estar constantemente rotando: si alguien se sien
 
 Como no hay Product Owner, Scrum Master ni una persona encargada en la gestión del proyecto, todos los integrantes participan activamente en la estimación de sprint, creación y asignación de tareas. 
 
-Esta decisión ha sido adoptada por el equipo desde el Sprint 1. Sin embargo, dependiendo de cómo va evolucionando el proyecto, puede sufrir modificaciones,
+Esta decisión ha sido adoptada por el equipo desde el Sprint 1. Sin embargo, dependiendo de la evolución del proyecto, puede sufrir modificaciones,
