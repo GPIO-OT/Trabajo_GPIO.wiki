@@ -30,7 +30,7 @@ El equipo inicia el desarrollo de una página web en la nube como sistema de vot
 Se decide utilizar Git como sistema de control de versiones y GitHub como plataforma remota de almacenamiento, colaboración y gestión del ciclo de vida del desarrollo del proyecto. 
 
 La elección de GitHub no se basa solamente en su capacidad para alojar repositorios, también actúa como una plataforma integral de trabajo colaborativo para el equipo de desarrollo: 
-* Incluye un sistema de gestión de Proyectos y de gestión de tareas (Issues) que permite asignar trabajo, priorizar funcionalidades y hacer seguimiento de errores.
+* Incluye un sistema de gestión de Proyectos y de gestión de tareas (Issues) que permite asignar trabajo, priorizarlos y hacer seguimiento de errores.
 * Integra una Wiki para compartir la documentación completa del proyecto.
 
 Además, el equipo de desarrollo ya posee experiencia previa utilizando GitHub, lo que reduce significativamente la curva de aprendizaje y los riesgos iniciales del proyecto. 
@@ -42,7 +42,7 @@ Además, el equipo de desarrollo ya posee experiencia previa utilizando GitHub, 
 * Trabajo paralelo seguro entre desarrolladores
 * Revisión de código mediante pull request
 * Backup remoto automático del proyecto
-* Gestión del proyecto, y gestión de tareas y errores mediante Issues
+* Gestión del proyecto (Github Projects), y gestión de tareas y errores mediante Issues
 * Integra herramienta para compartir documentación
 * Reducción de costes de infraestructura al usar un servicio con plan gratuito suficiente para el proyecto
 
@@ -60,6 +60,6 @@ Además, el equipo de desarrollo ya posee experiencia previa utilizando GitHub, 
 
 * Rechazado: No permite colaboración distribuida ni backup confiable.
 
-3. Otros proveedores de repositorios remotos
+3. Otros proveedores de repositorios remotos (por ejemplo, Gitlab)
 
 * No seleccionados porque el equipo de desarrollo tiene más experiencia trabajando con el repositorio elegido.
