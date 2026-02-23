@@ -34,9 +34,11 @@ Se requiere una metodología que permita:
 Como el equipo posee un tamaño reducido, las metodologías basadas en documentación extensa ralentizarían el progreso. Sin embargo, la ausencia de documentación puede provocar desorganización y deuda técnica.
 
 ## Decisión
-Se adopta una metodología ágil basada en Scrum, adaptada a un equipo pequeño. Se mantienen las reuniones retrospectivas, planificación de sprints, se harán reuniones semanales en vez de diarias, no hay roles de Scrum Master y Product Owner. Los 4 integrantes son full stack, por lo que cada uno puede tener tareas de frontend, backend y relacionada con la base de datos. 
+Se adopta una metodología ágil basada en Scrum, adaptada a un equipo pequeño. Se mantienen las reuniones retrospectivas, planificación de sprints, se harán reuniones semanales en vez de diarias, no hay roles de Scrum Master y Product Owner. 
 
-El proceso que se va a seguir es el siguiente:
+Los 4 integrantes son full stack, por lo que cada uno puede tener tareas de frontend, backend y relacionada con la base de datos. Esto hace que los integrantes del equipo tengan libertad para realizar cualquier tipo de tareas.
+
+El proceso de planificación que se va a seguir es el siguiente:
 
 ## Planificación
 * Backlog gestionado mediante Issues
