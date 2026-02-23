@@ -27,9 +27,9 @@ El equipo inicia el desarrollo de una página web en la nube como sistema de vot
 
 ## Decisión
 
-Se decide utilizar Git como sistema de control de versiones y GitHub como plataforma remota de almacenamiento, colaboración y gestión del ciclo de vida del desarrollo del proyecto. 
+Se decide utilizar Git como sistema de control de versiones y GitHub como plataforma remota de almacenamiento, colaboración y gestión del ciclo de vida del proyecto. 
 
-La elección de GitHub no se basa solamente en su capacidad para alojar repositorios, también actúa como una plataforma integral de trabajo colaborativo para el equipo de desarrollo: 
+La elección de GitHub no se basa solamente en su capacidad para alojar repositorios, también contiene diversas herramientas que cubren otras necesidades del proyecto: 
 * Incluye un sistema de gestión de Proyectos y de gestión de tareas (Issues) que permite asignar trabajo, priorizarlos y hacer seguimiento de errores.
 * Integra una Wiki para compartir la documentación completa del proyecto.
 
