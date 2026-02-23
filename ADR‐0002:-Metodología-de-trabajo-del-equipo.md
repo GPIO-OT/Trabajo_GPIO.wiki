@@ -55,6 +55,14 @@ Cada tarea tendrá asignada una prioridad:
 * Trabajo en ramas: main (producción), desarrollo (para las pruebas) y ramas personales para implementar código
 * Integración mediante Pull Requests
 * Commits pequeños y descriptivos
+* Utilización de herramientas de IA para el desarrollo y documentación
+
+### Utilización de la IA
+El uso de la IA en este proyecto proporciona ventaja para cumplir con los objetivos establecidos en los sprints, gracias a la generación asistida de código, elaboración de plantillas y mejoras en la documentación. Sin embargo, su uso tiene ciertas restricciones para asegurar la calidad del producto y su mantenimiento:
+* Todo el código generado debe ser revisado por una persona antes de integrarse. Los desarrolles deben entender el código generado para que sea posible añadir futuras funcionalidades y arreglar errores.
+* Las decisiones técnicas nunca se delegan a la IA
+* No se introducirán datos sensibles, credenciales ni información privada en los asistentes
+* Los Pull Requests deben poder explicarse sin depender de la IA
 
 ## Pruebas
 * Pruebas unitarias durante el desarrollo
@@ -75,6 +83,7 @@ Cada tarea tendrá asignada una prioridad:
 * Visibilidad del progreso del proyecto
 * Reducción de riesgos técnicos
 * Más libertad e importancia en el proyecto a todos los miembros del equipo
+* Aumento en productividad en tareas repetitivas y en documentar, gracias a la IA
 
 ### Negativas
 * Requiere disciplina constante del equipo
