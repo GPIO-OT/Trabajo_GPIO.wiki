@@ -67,7 +67,6 @@ El uso de la IA en este proyecto busca proporcionar una mayor velocidad para cum
 * Los Pull Requests deben poder explicarse sin depender de la IA
 
 ## Pruebas
-* Pruebas unitarias durante el desarrollo
 * Pruebas de integración al finalizar cada funcionalidad
 * Pruebas de aceptación al final del sprint
 
