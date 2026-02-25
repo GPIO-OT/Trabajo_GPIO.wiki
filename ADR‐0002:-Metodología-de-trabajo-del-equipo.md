@@ -60,7 +60,12 @@ Cada tarea tendrá asignada una prioridad:
 * Utilización de herramientas de IA para el desarrollo de código y documentación
 
 ### Utilización de la IA y restricciones
-El uso de la IA en este proyecto busca proporcionar una mayor velocidad para cumplir con los objetivos establecidos en los sprints, gracias a la generación asistida de código, elaboración de plantillas y documentación. Sin embargo, su uso tiene ciertas restricciones para asegurar la calidad del producto y su mantenimiento:
+El uso de la IA en este proyecto busca proporcionar una mayor velocidad para cumplir con los objetivos establecidos en los sprints, gracias a la generación asistida de código, elaboración de plantillas y documentación. Hemos usado los siguientes asistentes de inteligencia artificial:
+* Github Copilot
+* Cursor
+* ChatGPT
+
+Sin embargo, su uso tiene ciertas restricciones para asegurar la calidad del producto y su mantenimiento:
 * Todo el código generado debe ser revisado por dos integrantes del equipo antes de integrarse. Los desarrolles deben entender el código generado para que sea posible añadir futuras funcionalidades y arreglar errores
 * Las decisiones técnicas nunca se deben delegar a la IA
 * No se introducirán datos sensibles, credenciales ni información privada en los asistentes
