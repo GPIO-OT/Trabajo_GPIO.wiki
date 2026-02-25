@@ -66,7 +66,7 @@ El uso de la IA en este proyecto busca proporcionar una mayor velocidad para cum
 * ChatGPT
 
 Sin embargo, su uso tiene ciertas restricciones para asegurar la calidad del producto y su mantenimiento:
-* Todo el código generado debe ser revisado por dos integrantes del equipo antes de integrarse. Los desarrolles deben entender el código generado para que sea posible añadir futuras funcionalidades y arreglar errores
+* Todo el código generado debe ser revisado por los integrantes del equipo antes de integrarse. Los desarrolles deben entender el código generado para que sea posible añadir futuras funcionalidades y arreglar errores
 * Las decisiones técnicas nunca se deben delegar a la IA
 * No se introducirán datos sensibles, credenciales ni información privada en los asistentes
 * Los Pull Requests deben poder explicarse sin depender de la IA
