@@ -33,7 +33,7 @@ El sistema consiste en una aplicación web de votación accesible desde navegado
 Se adopta una arquitectura en tres bloques, ejecutados en contenedores Docker, orquestados mediante Docker Compose:
 * Frontend: Aplicación cliente desarrollada en React + TypeScript
 * Backend: API REST desarrollada en Flask (Python)
-* Base de datos: MySQL
+* Base de datos: MySQL + ORMs
 
 ### Comunicación entre componentes
 * El Frontend se comunica exclusivamente con el Backend mediante API REST HTTP.
