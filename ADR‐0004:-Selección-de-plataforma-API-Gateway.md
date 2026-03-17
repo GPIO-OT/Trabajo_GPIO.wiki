@@ -27,4 +27,22 @@ Kong se ejecutará dentro de un Docker nuevo y actuará como intermediario entre
 
 ## Consecuencias
 ### Positivas
-- Independencia del proveedor cloud (Vendor Lock-in): Se puede desplegar en AWS y también en otros entornos, por lo que 
+- Independencia del proveedor cloud: Se puede desplegar en AWS y también en otros entornos, por lo que no sería un problema si en el futuro se cambia de proveedor cloud
+- Despliegue en contenedores: se puede desplegar en un contenedor, como el resto de los componentes de la web. Esto permite el escalado horizontal
+- Soporta el estándar OAuth2: permite utilizar el estándar de autorización segura
+- Se puede utilizar la versión gratuita
+
+### Negativas
+- Dificultad en integrarlo por primera vez y que funcione
+
+
+## Alternativas consideradas 
+- AWS API Gateway
+1- Dependencia del proveedor.
+2- Deja de ser gratuito después de 12 meses. Además, los primeros 12 meses son gratuitos solamente si no superas el limite de llamadas.
+
+- No usar API Gateway
+1- Rechazado por problemas de seguridad
+2- Habría que añadir un balanceador de carga
+
+
