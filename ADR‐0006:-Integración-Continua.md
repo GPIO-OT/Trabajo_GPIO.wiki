@@ -1,4 +1,4 @@
-# ADR-006: Integración Continua
+# ADR-0006: Integración Continua
 
 ## Índice
 - [Estado](#Estado)
