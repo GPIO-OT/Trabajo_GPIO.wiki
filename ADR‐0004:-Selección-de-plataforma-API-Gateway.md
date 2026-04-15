@@ -41,9 +41,15 @@ Se gestionan usuarios mediante API Keys y grupos de acceso (ACLs):
 - cliente-web
   - API Key: gpio-api-key-2026
   - Grupo (ACL): frontend
+  - Tiene acceso a los endpoints:
+     - "/participants"
+     - "/"
+
 - cliente-test
   - API Key: gpio-test-key-2026
   - Grupo (ACL): testing
+  - Tiene acceso a los endpoints:
+     - "/"
 
 Cada usuario debe incluir su API Key en las peticiones para ser autenticado.
 
