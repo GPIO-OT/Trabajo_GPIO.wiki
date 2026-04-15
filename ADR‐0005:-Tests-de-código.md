@@ -1,4 +1,4 @@
-# ADR-005: Tests de código
+# ADR-0005: Tests de código
 
 ## Índice
 - [Estado](#Estado)
