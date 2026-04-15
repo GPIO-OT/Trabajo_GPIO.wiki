@@ -1,4 +1,4 @@
-# ADR-007: Despliegue y componentes de AWS
+# ADR-0007: Despliegue y componentes de AWS
 
 ## Índice
 - [Estado](#Estado)
