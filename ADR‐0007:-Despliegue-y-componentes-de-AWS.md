@@ -172,6 +172,35 @@ Estructura de archivos:
 
 5. Obtención de endpoints mediante outputs.tf
 
+### Despliegue continuo (CD)
+
+Además del despliegue inicial de infraestructura con Terraform, el proyecto dispone de un proceso de despliegue continuo automatizado mediante GitHub Actions.
+
+#### Funcionamiento
+El workflow de CD se ejecuta automáticamente cuando se realiza un push sobre la rama main.
+
+Su objetivo no es crear infraestructura nueva, sino actualizar la aplicación desplegada en AWS.
+
+El proceso realiza las siguientes acciones:
+1. Descarga el código del repositorio.
+2. Se autentica en AWS mediante credenciales almacenadas como secretos de GitHub.
+3. Construye las imágenes Docker del backend, frontend y Kong.
+4. Publica dichas imágenes en Amazon ECR.
+5. Fuerza un nuevo despliegue de los servicios ECS para que descarguen la versión más reciente de las imágenes.
+6. Espera a que los servicios queden estables.
+
+#### Alcance del CD
+Este despliegue continuo actúa únicamente sobre los contenedores y servicios ya existentes en AWS.
+
+No ejecuta `terraform apply`, por lo que:
+- Los cambios en el código de la aplicación sí se despliegan automáticamente.
+- Los cambios en la infraestructura definida en `main.tf` no se aplican automáticamente.
+- Si se modifica la infraestructura, es necesario ejecutar Terraform manualmente.
+
+#### Ventajas
+- Automatiza la publicación de nuevas versiones.
+- Reduce el despliegue manual de cambios de aplicación.
+- Mantiene actualizado el entorno desplegado tras cambios en `main`.
 
 ### Prueba del sistema
 
