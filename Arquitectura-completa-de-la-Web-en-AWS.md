@@ -50,3 +50,26 @@ Se han creado los siguientes Security Groups para los componentes:
     * backend: CPU 256, memoria 384
     * kong: CPU 256, memoria 768
     * frontend: CPU 256, memoria 256
+
+## Balanceo de Carga
+ALB público (aws_lb.main): 
+* Punto de entrada de la web desde Internet (puerto 80)
+* Target groups:
+  * frontend-tg: puerto del frontend, health check en /
+  * kong-tg: puerto de Kong, health check en /gateway/alive
+* Listener principal (aws_lb_listener.http): por defecto reenvía al target group de frontend
+* Regla adicional (aws_lb_listener_rule.gateway_to_kong): Para rutas que coinciden con /gateway o /gateway/*, redirige al target group de Kong (prioridad 20)
+ALB interno (aws_lb.backend_internal):
+* Privado (aísla el backend)
+* Target group backend-tg con health check en var.backend_health_check_path
+* Listener en puerto backend_container_port que reenvía al backend
+
+## Configuración de Kong (API Gateway)
+Funciones: Autenticación, Autorización, Auditoría
+Características: CPU 256, memoria 768
+
+## Logs y Monitorización
+Cada servicio tiene su propio grupo de logs, con una retención de 30 días:
+* Frontend: /ecs/project-frontend
+* Kong: /ecs/project-kong
+* Backend: /ecs/project-backend
