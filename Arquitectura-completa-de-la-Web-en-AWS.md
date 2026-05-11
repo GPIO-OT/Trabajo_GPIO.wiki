@@ -22,5 +22,31 @@ A continuación, se puede observar una imagen de la arquitectura completa:
 
 ## Seguridad
 Se han creado los siguientes Security Groups para los componentes:
-* 
+* Security Group alb para el ALB público (puerto 80) 
+* Security Group kong para Contenedor Kong. El Kong API Gateway no es accesible directamente desde Internet
+* Security Group frontend para el Frontend, que se publica mediante el ALB público.
+* Security Group backend para el Backend. Permite tráfico únicamente desde el ALB interno, dejando al Backend aislado del exterior
+* Security Group backend_alb para el ALB interno. Permite tráfico desde el Kong API Gateway y el Frontend
+* Security Group ecs_instances para instancias EC2 del clúster. Solo reglas de salida (todo el tráfico)
+* Security Group rds para la Base de datos MySQL. Hace que la base de datos solo se comunique con el Backend
 
+## Almacenamiento y Datos
+* Repositorios ECR: los tres repositorios Backend, Kong, Frontend para almacenar las imágenes Docker. Tienen escaneo automático de vulnerabilidades y borrado forzado
+* RDS MySQL: se despliega una instancia MySQL en RDS, con la siguiente configuración:
+|Característica | Valor|
+|-- | --|
+|Motor | MySQL 8.0|
+|Tipo | db.t3.micro|
+|Multi-AZ | Sí|
+|Almacenamiento | 20 GB|
+|Backups | 7 días|
+|Acceso público | No|
+* ECS y EC2: 
+  * Cluster ECS (aws_ecs_cluster.main): ejecución de contenedores
+  * Launch Template (aws_launch_template.ecs): AMI oficial de ECS optimizada
+  * EC2 Auto Scaling Group (aws_autoscaling_group.ecs): Capacidad fija de 3 instancias (deseada, mínima, máxima).
+  * Capacity Provider (aws_ecs_capacity_provider.main): Gestiona el escalado automático
+  * Task Definition - tres definiciones (awsvpc):
+    * backend: CPU 256, memoria 384
+    * kong: CPU 256, memoria 768
+    * frontend: CPU 256, memoria 256
