@@ -9,7 +9,7 @@ La web está compuesta por:
 * Backend desplegado en contenedores
 * Base de datos MySQL en RDS
 
-A continuación, se puede observar una imagen de la arquitectura completa:
+A continuación, se puede observar una imagen de la arquitectura completa para entender su funcionamiento:
 <img width="737" height="496" alt="image" src="https://github.com/user-attachments/assets/367133b6-124c-41b0-aef6-4b8cdbb36aef" />
 
 ## Red y conectividad
@@ -33,6 +33,7 @@ Se han creado los siguientes Security Groups para los componentes:
 ## Almacenamiento y Datos
 * Repositorios ECR: los tres repositorios Backend, Kong, Frontend para almacenar las imágenes Docker. Tienen escaneo automático de vulnerabilidades y borrado forzado
 * RDS MySQL: se despliega una instancia MySQL en RDS, con la siguiente configuración:
+
 |Característica | Valor|
 |-- | --|
 |Motor | MySQL 8.0|
@@ -41,6 +42,7 @@ Se han creado los siguientes Security Groups para los componentes:
 |Almacenamiento | 20 GB|
 |Backups | 7 días|
 |Acceso público | No|
+
 * ECS y EC2: 
   * Cluster ECS (aws_ecs_cluster.main): ejecución de contenedores
   * Launch Template (aws_launch_template.ecs): AMI oficial de ECS optimizada
