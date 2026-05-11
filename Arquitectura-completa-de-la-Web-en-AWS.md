@@ -73,3 +73,5 @@ Cada servicio tiene su propio grupo de logs, con una retención de 30 días:
 * Frontend: /ecs/project-frontend
 * Kong: /ecs/project-kong
 * Backend: /ecs/project-backend
+
+
