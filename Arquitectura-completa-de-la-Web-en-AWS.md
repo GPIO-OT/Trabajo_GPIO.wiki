@@ -15,7 +15,7 @@ A continuación, se puede observar una imagen de la arquitectura completa para e
 ## Red y conectividad
 * VPC (aws_vpc.main) con DNS habilitado
 * Subredes públicas (aws_subnet.public): Dos subredes en diferentes zonas de disponibilidad, con IPs públicas automáticas y enrutamiento a través del Internet Gateway.
-* Subredes privadas (aws_subnet.private): Dos subredes sin IPs públicas (no son accesibles directamente desde Internet), con salida a Internet a través de NAT Gateways.
+* Subredes privadas (aws_subnet.private): Dos subredes IPs privadas (no son accesibles directamente desde Internet), con salida a Internet a través de NAT Gateways.
 * Internet Gateway (aws_internet_gateway.main): Permite la comunicación con internet para las subredes públicas.
 * NAT Gateways  (aws_nat_gateway.main): Uno por cada subred pública. Permiten a los recursos en subredes privadas puedan comunicarse con internet, sin que lo tengan que hacer directamente.
 * Route Tables: Tabla pública (ruta 0.0.0.0/0) que redirige el tráfico hacia el Internet Gateway. Tablas privadas (ruta 0.0.0.0/0) redirige el tráfico hacia el NAT Gateway correspondiente.
