@@ -46,31 +46,36 @@ Se contrata una gestoría externa con un coste de 3000€ anual.
 | Coste diario | 2,12               | 0,071              | 0,29                | 2,48   |
 | Coste anual  | 774,33             | 25,81              | 106,04              | 906,18 |
 
-## Otros costes operativos
+
+Gráfica con los costes por servicio:
+
+<img width="662" height="432" alt="image" src="https://github.com/user-attachments/assets/82e911f2-3ab1-4baf-8ec2-7bebc1f8ba94" />
+
+
+
+# Otros costes operativos
 * Docker Team: 15 dólares mensuales por usuario (12.72€)
 * Kong Konnect: 105 dólares mensuales (89.07€)
 * Dominio web .com: 15€ anuales
 * Herramientas de IA para cada desarrollador: 19 dólares (16,12€)
 * Los para desarrollo serán con licencia gratuita. Para monitorizar, se utilizará el plan gratuito de Grafana
 
-|               | Licencia Docker Team | Licencia Kong Konnect | Dominio web .com | Github Copilot | Total   |
+|               | Licencia Docker Team | Licencia Kong Konnect | Dominio web .com | Herramientas IA | Total   |
 |---------------|----------------------|-----------------------|------------------|----------------|---------|
-| Coste mensual | 12,72                | 89,07                 |                  | 64,48          | 204,43  |
-| Coste anual   | 152,64               | 1068,84               | 15               | 773,76         | 2468,16 |
+| Coste mensual | 12,72                | 89,07                 |                  | 90,03          | 229,98  |
+| Coste anual   | 152,64               | 1068,84               | 15               | 1080,36        | 2774,76 |
 
 ## Coste total anual
 * Cada año hay un incremento salarial del 2%
 * Cada año se incrementa un 3% el coste de las herramientas
 
-| Año         | Coste salarial estimado | Coste herramientas | Coste      |
-|-------------|-------------------------|--------------------|------------|
-| 1           | 128530,50               | 3537,06            | 132067,56  |
-| 2           | 131101,11               | 3643,17            | 134744,28  |
-| 3           | 133723,13               | 3752,47            | 137475,60  |
-| 4           | 136397,59               | 3865,04            | 140262,64  |
-| 5           | 139125,55               | 3980,99            | 143106,54  |
-| 6           | 141908,06               | 4100,42            | 146008,48  |
-| 7           | 144746,22               | 4223,44            | 148969,65  |
-| Coste total | 955532,16               | 27102,60           | 982634,76  |
-
-
+|Año        |Coste salarial estimado|Coste herramientas|Coste    |
+|-----------|-----------------------|------------------|---------|
+|1          |128530,50              |3843,66           |132374,16|
+|2          |131101,11              |3958,97           |135060,08|
+|3          |133723,13              |4077,74           |137800,87|
+|4          |136397,59              |4200,07           |140597,67|
+|5          |139125,55              |4326,07           |143451,62|
+|6          |141908,06              |4455,86           |146363,91|
+|7          |144746,22              |4589,53           |149335,75|
+|Coste total|955532,16              |29451,91          |984984,07|
